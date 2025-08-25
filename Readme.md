@@ -1,40 +1,5 @@
-# Urbaneye
+# Firebase Studio
 
-Urbaneye is a project aimed at providing insights and solutions for urban environments.
+This is a NextJS starter in Firebase Studio.
 
-## Features
-
-- Data analysis for urban planning
-- Visualization tools
-- Real-time monitoring
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/urbaneye.git
-cd urbaneye
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-## Usage
-
-Start the application:
-
-```bash
-npm start
-```
-
-## Contributing
-
-Contributions are welcome! Please open issues or submit pull requests.
-
-## License
-
-This project is licensed under the MIT License.
+To get started, take a look at src/app/page.tsx.
